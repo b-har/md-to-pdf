@@ -1,0 +1,222 @@
+@page {
+  size: letter;
+  margin: 0.7in 0.75in;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #1f2328;
+}
+
+.markdown-body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  word-wrap: break-word;
+}
+
+.markdown-body > :first-child {
+  margin-top: 0;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin: 1.25em 0 0.6em;
+  font-weight: 600;
+  line-height: 1.25;
+  break-after: avoid;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.markdown-body h2 {
+  font-size: 1.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.markdown-body h3 { font-size: 1.25em; }
+.markdown-body h4 { font-size: 1em; }
+.markdown-body h5 { font-size: 0.875em; }
+.markdown-body h6 { font-size: 0.85em; color: #656d76; }
+
+.markdown-body p,
+.markdown-body ul,
+.markdown-body ol,
+.markdown-body dl,
+.markdown-body table,
+.markdown-body blockquote,
+.markdown-body pre {
+  margin: 0 0 1em;
+}
+
+.markdown-body a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+.markdown-body strong { font-weight: 600; }
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 2em;
+}
+
+.markdown-body li + li {
+  margin-top: 0.25em;
+}
+
+.markdown-body li > ul,
+.markdown-body li > ol,
+.markdown-body li > p {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.markdown-body blockquote {
+  margin-left: 0;
+  padding: 0 1em;
+  color: #656d76;
+  border-left: 0.25em solid #d0d7de;
+  break-inside: avoid;
+}
+
+.markdown-body code {
+  font-family: Consolas, "Cascadia Mono", ui-monospace, monospace;
+  font-size: 85%;
+  background: #eff1f3;
+  padding: 0.2em 0.4em;
+  border-radius: 6px;
+}
+
+.markdown-body pre,
+.markdown-body .highlight pre {
+  background-color: #f6f8fa !important;
+  border-radius: 6px;
+  padding: 16px !important;
+  line-height: 1.45;
+  overflow: visible;
+  break-inside: avoid;
+}
+
+.markdown-body pre code,
+.markdown-body .highlight pre code {
+  background: none !important;
+  padding: 0;
+  border-radius: 0;
+  font-size: 85%;
+  white-space: pre-wrap !important;
+  word-break: break-word;
+}
+
+.markdown-body pre code > span {
+  display: block !important;
+  white-space: pre-wrap !important;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  break-inside: avoid;
+}
+
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid #d0d7de;
+  padding: 6px 13px;
+}
+
+.markdown-body th {
+  font-weight: 600;
+  background: #f6f8fa;
+}
+
+.markdown-body tr {
+  break-inside: avoid;
+}
+
+.markdown-body tr:nth-child(2n) {
+  background: #f6f8fa;
+}
+
+.markdown-body img {
+  max-width: 100%;
+  break-inside: avoid;
+}
+
+.markdown-body hr {
+  height: 0.25em;
+  margin: 1.5em 0;
+  background: #d0d7de;
+  border: 0;
+}
+
+.markdown-body input[type="checkbox"] {
+  margin: 0 0.4em 0.15em 0;
+  vertical-align: middle;
+}
+
+.markdown-body del {
+  color: #656d76;
+}
+
+.markdown-body pre.frontmatter {
+  background-color: #ffffff !important;
+  border: 1px solid #d0d7de;
+  padding: 10px 16px !important;
+  margin-bottom: 1.5em;
+  font-family: Consolas, "Cascadia Mono", ui-monospace, monospace;
+  font-size: 85%;
+  color: #656d76;
+  white-space: pre-wrap;
+}
+
+.markdown-body blockquote.alert {
+  padding: 0.5em 1em;
+  color: inherit;
+  border-left-color: var(--alert, #d0d7de);
+}
+
+.markdown-body blockquote.alert > :last-child { margin-bottom: 0; }
+
+.markdown-body .alert-title {
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  color: var(--alert, inherit);
+}
+
+.markdown-body .alert-note { --alert: #0969da; }
+.markdown-body .alert-tip { --alert: #1a7f37; }
+.markdown-body .alert-important { --alert: #8250df; }
+.markdown-body .alert-warning { --alert: #9a6700; }
+.markdown-body .alert-caution { --alert: #cf222e; }
+
+.markdown-body sup { font-size: 75%; line-height: 0; }
+
+.markdown-body .footnotes {
+  margin-top: 2em;
+  font-size: 85%;
+  color: #656d76;
+}
+
+.markdown-body .footnotes hr { height: 1px; }
