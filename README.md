@@ -40,4 +40,4 @@ md-to-pdf --license
 
 With no path, the program prints a one-line hint and tells you to run `md-to-pdf -h`.
 
-Chrome or Edge has to be installed.
+<mark>Chrome or Edge has to be installed.</mark>
